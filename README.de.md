@@ -112,6 +112,15 @@ Keine F-Tasten? Gib `/shellaris dateien` ein, oder `netz`, `chats`, `konnektoren
 
 </details>
 
+## Was Shellaris auf deinem Computer macht
+
+Shellaris verschickt nichts ins Internet und sammelt nichts. Alles läuft auf deinem Computer, und das meiste davon erst, wenn du etwas drückst.
+
+- **Es ändert die Ansicht.** Deine Nachrichten, Claudes Antworten und Claudes Fragen zeichnet es selbst. Zeilen, die andere Mods über das Eingabefeld setzen, blendet es aus; in den Einstellungen holst du sie unter „Überall“ mit „Zeilen anderer Mods“ zurück. Hast du eine eigene Statuszeile, steht dort stattdessen die Zeile mit den Tasten.
+- **Es gibt Claude einen Hinweis.** Ein kurzer Text von etwa 260 Tokens im Systemprompt sagt, dass Tabellen, Diagramme und Hinweise hier gezeichnet werden. Wählst du bei den Nachrichten „Original“, fällt er weg.
+- **Es startet Programme.** `git` liest für die Leiste den Branch und die Änderungen. Den Branch wechseln oder Git einrichten tut es nur, wenn du das im Menü auswählst. Windows Terminal öffnet sich, wenn du einen Chat rechts, darunter oder im Tab willst. Eine Datei öffnet sich im Programm, das dein Computer dafür nimmt, unter Windows über den Explorer oder PowerShell. PowerShell liest auch Bilder ein, damit das Terminal sie zeigen kann.
+- **Es schreibt Dateien.** Das sind die eigenen Einstellungen, das Farbthema `~/.claude/themes/shellaris.json` und die Einstellungsdatei von Windows Terminal, diese aber nur, wenn du Durchsichtigkeit oder Hintergrundbild änderst.
+
 ## Aktualisieren oder ausschalten
 
 In einer Shell:

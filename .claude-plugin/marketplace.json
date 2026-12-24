@@ -1,5 +1,6 @@
 {
   "name": "shellaris",
+  "description": "Shellaris turns Claude Code in your terminal into an app.",
   "owner": {
     "name": "aprooritech"
   },

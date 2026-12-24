@@ -110,6 +110,15 @@ No F keys? Type `/shellaris files`, or `network`, `chats`, `connectors`, `settin
 
 </details>
 
+## What Shellaris does on your computer
+
+Shellaris sends nothing over the internet and collects nothing. All of it runs on your computer, and most of it only when you press something.
+
+- **It changes the view.** It draws your messages, Claude's replies and Claude's questions itself. It hides lines that other mods put above the prompt; you get them back in the settings under “Everywhere” with “Lines of other mods”. If you have a status line of your own, the line with the keys stands in its place.
+- **It gives Claude a hint.** A short text of about 260 tokens in the system prompt says that tables, charts and notes are drawn here. If you choose “Original” for the messages, it is left out.
+- **It starts programs.** `git` reads the branch and the changes for the bar, and switches the branch or sets up Git only when you pick that in the menu. Windows Terminal opens when you want a chat to the right, below or in a tab. A file opens in the program your computer uses for it, on Windows through Explorer or PowerShell. PowerShell also reads pictures so that they can be shown in the terminal.
+- **It writes files.** That is its own settings, the colour theme `~/.claude/themes/shellaris.json`, and the settings file of Windows Terminal, but that one only if you change opacity or background picture.
+
 ## Update or switch off
 
 In a shell:
