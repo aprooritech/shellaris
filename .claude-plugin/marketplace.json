@@ -1,0 +1,13 @@
+{
+  "name": "shellaris",
+  "owner": {
+    "name": "aprooritech"
+  },
+  "plugins": [
+    {
+      "name": "shellaris",
+      "source": "./",
+      "description": "Turns Claude Code into an app: button bar, chats side by side, live files, agent network, connectors and beautiful replies. In six languages."
+    }
+  ]
+}

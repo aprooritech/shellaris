@@ -1,0 +1,19 @@
+{
+  "name": "shellaris",
+  "version": "1.0.0",
+  "description": "Turns Claude Code into an app: button bar, chats side by side, live files, agent network, connectors and beautiful replies. In six languages.",
+  "license": "MIT",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "aprooritech"
+  },
+  "homepage": "https://github.com/aprooritech/shellaris",
+  "repository": "https://github.com/aprooritech/shellaris",
+  "keywords": [
+    "mod",
+    "terminal",
+    "ui",
+    "agents",
+    "themes"
+  ]
+}
