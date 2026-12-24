@@ -1,57 +1,125 @@
-# Shellaris for Claude Code
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
+    <img src="docs/logo-light.svg" alt="Shellaris" width="600">
+  </picture>
+</p>
 
-[Deutsch](README.de.md)
+<p align="center">
+  Turns Claude Code in your terminal into an app.<br>
+  Buttons to click, agents you can watch, replies that are a pleasure to read.
+</p>
 
-Turns the Claude CLI into an app. The mod only changes how Claude Code looks and handles in the terminal. Claude itself, your chats and your files stay as they are.
+<p align="center"><b>English</b> &nbsp;·&nbsp; <a href="README.de.md">Deutsch</a></p>
+
+![Claude Code with Shellaris: a prompt goes in, five agents start and light up in a small galaxy at the top right, then the reply is drawn as a card with a table, bars and a checklist](docs/shellaris.webp)
 
 ## Install
 
-At the prompt of Claude Code in a terminal:
+Type this at the prompt of Claude Code in a terminal:
 
 ```
 /plugin install shellaris --marketplace aprooritech/shellaris
 ```
 
-Answer `y` to add the marketplace and press Enter for the user scope. Then type `/tui fullscreen` once, for buttons you can click and the side panel.
+1. Answer `y` to add the marketplace and press Enter for the user scope.
+2. Type `/tui fullscreen` once. That turns on the buttons and the side panel.
 
-From a shell the same goes with `claude plugin install shellaris --marketplace aprooritech/shellaris`.
+Shellaris only changes how Claude Code looks and handles. Claude itself, your chats and your files stay as they are.
 
-You need a current Claude Code (made with 2.1.355 to 2.1.358). Built and tested on Windows 11 with Windows Terminal; on a Mac or Linux it should run too, without split chats and pictures, but nobody has tried it there yet.
+## Watch your agents work
 
-## What there is
+When Claude shares out the work, every agent becomes a glowing point, with signals running between them. You see who does what, how long it has taken and who waits for whom. Pick a sphere, a galaxy or a brain.
 
-- **Button bar** above the prompt: new chat, a chat to the right, below or in a tab, files, network, chats, connectors, settings. Below it the model (older ones too), how hard Claude thinks (Ultracode too), context, usage (how much of your limit is gone), Git and folder, and at the far right one button for the microphone (voice input on or off) and the phone (call Claude, press again to hang up); a wave runs beside whichever is on. A click opens a menu to change it.
-- **Files**: where you are, what this chat created or changed, and the file Claude is writing this moment lights up. A click shows the changes.
-- **Network**: every agent as a glowing point in a living network, with signals between them. Below it stands who does what, who waits for whom and which task depends on which. Fold the side panel away with » and a small network stays at the top right (from 134 columns on). There too you see every agent at work and what it does; your messages move beside it, so nothing covers it.
-- **Chats**: which chats are open and what they do, and earlier ones to go on with, here or beside this one.
-- **Connectors**: what Claude is connected to (claude.ai, plugins, your own servers), which of them need you to sign in or do not answer, and the tools each one brings. “Manage” opens Claude's own list to sign in, switch off and on.
-- **Replies as cards**, already while Claude writes: your messages as bubbles, typed commands as small round buttons, Claude's text as cards, with tables, checklists, notes, code with a copy button, bars, curves, columns, flow charts and pictures.
-- **Questions as cards** when Claude wants to know something from you.
-- **Settings**: six languages (English, German, Spanish, French, Portuguese, Chinese), 15 colour themes, nine moving backgrounds, the look of messages (filled cards, light frames or Claude's original), the kind of network, opacity and picture of the terminal window, and what is shown at all.
+![The network in the large view: six agents around Claude in the middle, with their names, what each one is doing and how long it has been at it](docs/network.webp)
+
+Fold the side panel away and a small network stays in the corner of your chat.
+
+## Replies you want to read
+
+Tables, bars, curves, flow charts, checklists, notes and code with a copy button, drawn while Claude is still writing.
+
+![Two replies as cards: one with a table, bars, a checklist and a tip, the other with a flow chart and a block of code](docs/replies.webp)
+
+When Claude needs a decision from you, you get cards to choose from:
+
+![Claude asks where dark mode should start and offers three cards to choose from](docs/question.webp)
+
+## One bar for everything
+
+Above the prompt you open new chats and see your model, how hard Claude thinks, context, usage, Git and folder. Click one to see more or to change it. At the far right are the microphone and the phone, for talking to Claude.
+
+![The button bar with its menus opening one after the other: model, thinking, usage and Git](docs/bar.webp)
+
+## Beside the chat
+
+Besides the network, the side panel has four more parts:
+
+- **Files**: what this chat created or changed. The file Claude is writing this moment lights up, and a click shows the changes.
+- **Chats**: which chats are open and what they are doing, and earlier ones to go on with.
+- **Connectors**: what Claude is connected to, which tools that brings, and what needs you to sign in.
+- **Settings**: language, colours, backgrounds, and what is shown at all.
+
+<p align="center">
+  <img src="docs/files.webp" width="49%" alt="The files tab: a file being written lights up, below it what this chat changed and the project">
+  <img src="docs/chats.webp" width="49%" alt="The chats tab: three open chats and an earlier one">
+  <img src="docs/connectors.webp" width="49%" alt="The connectors tab: three connected servers with their tools, one out of reach">
+  <img src="docs/settings.webp" width="49%" alt="The settings tab: language and colour theme">
+</p>
+
+## Several chats at once
+
+Open a new chat to the right, below or in a tab, and move between them with Alt and the arrow keys. This needs Windows Terminal.
+
+![Two chats side by side in one window](docs/chats-side-by-side.webp)
+
+## Fifteen colour themes
+
+![The fifteen colour themes, each shown as a star: Claude, Ocean, Forest, Violet, Rose, Neon, Mono, Sun, Night, Cherry, Mint, Nord, Vampire, Coffee and Lava](docs/themes.webp)
+
+There are also nine moving backgrounds, three looks for messages, and six languages: English, German, Spanish, French, Portuguese and Chinese. All of it is in the settings, press F6.
 
 ## Keys
 
 | Key | What happens |
 | --- | --- |
-| F2 | Button bar: arrow keys move, Enter presses, Esc leaves it |
-| F3, F4, F5, F6, F7 | Files, network, chats, settings, connectors: arrow keys move (while the prompt is empty), Enter opens, the same key closes |
-| 1 to 5 | change the part of the side panel. In the large view of the network use the arrow keys and Enter, and go back with Esc or “Small” |
-| Alt + arrow keys | move between chats in split windows |
-| Alt + Shift + arrow keys | make a split window larger or smaller |
+| <kbd>F2</kbd> | Button bar: arrow keys move, Enter presses, Esc leaves it |
+| <kbd>F3</kbd> <kbd>F4</kbd> <kbd>F5</kbd> <kbd>F6</kbd> <kbd>F7</kbd> | Files, network, chats, settings, connectors. The same key closes them again |
+| <kbd>1</kbd> to <kbd>5</kbd> | Change the part of the side panel |
+| <kbd>Alt</kbd> + arrow keys | Move between chats in split windows |
+| <kbd>Alt</kbd> + <kbd>Shift</kbd> + arrow keys | Make a split window larger or smaller |
 
-Without F keys: `/shellaris`, `/shellaris files`, `/shellaris network`, `/shellaris chats`, `/shellaris connectors`, `/shellaris settings`.
+No F keys? Type `/shellaris files`, or `network`, `chats`, `connectors`, `settings`.
 
 ## Good to know
 
-- Clicking, and the side panel beside the chat, need the fullscreen layout: `/tui fullscreen`. Back: `/tui classic`.
-- Split chats need Windows Terminal, pictures in the terminal need Windows.
-- Model and thinking also apply to new chats, as with `/model` and `/effort`; Ultracode only to the running one.
-- If a command stands in the prompt after you pressed Right, Below or Tab, the mod may not start programs in this folder itself (that is so in background chats whose folder you have not trusted yet). Type `!` in front of it and press Enter, and the chat opens.
-- To colour Claude's own parts too (frames, side panel, loading line): Settings, “Claude's own colours”, press “Like the colour theme” and pick “Shellaris” in the list once. The way back is in the same place.
-- Chats that run on in the background stand under “Open now”. Press one, then Right, Below or Tab.
-- Opacity and background picture change the settings file of Windows Terminal. A copy from before the first change lies beside it (`settings.json.before-shellaris`).
-- While your phone or the desktop app is connected to the chat, or when you do not answer for a minute and a half, Claude asks in its own dialog again, so that the question reaches you there too.
+- You need a current Claude Code. Shellaris was made with 2.1.355 to 2.1.358.
+- Built and tested on Windows 11 with Windows Terminal. On a Mac or Linux it should run too, without split chats and pictures, but nobody has tried it there yet.
 
-## Switching it off
+<details>
+<summary><b>More questions and answers</b></summary>
 
-`claude plugin disable shellaris` turns the mod off, `claude plugin enable shellaris` turns it on again, `claude plugin update shellaris` fetches a newer version.
+- **Buttons do not react, or there is no side panel?** Both need the fullscreen layout: `/tui fullscreen`. Back: `/tui classic`.
+- **Where is the small network?** It needs a window at least 134 columns wide and a closed side panel.
+- **Do model and thinking also count for new chats?** Yes, as with `/model` and `/effort`. Ultracode counts only for the running chat.
+- **A command stands in the prompt after you pressed Right, Below or Tab?** Then Shellaris may not start programs in this folder itself, for example in background chats whose folder you have not trusted yet. Type `!` in front of it and press Enter, and the chat opens.
+- **How do Claude's own parts take on the colours too,** such as frames and the loading line? In the settings under “Claude's own colours”, press “Like the colour theme” and pick “Shellaris” in the list once. The way back is in the same place.
+- **What about chats that run on in the background?** They stand under “Open now”. Press one, then Right, Below or Tab.
+- **Does Shellaris change my Windows Terminal?** Only if you change opacity or background picture in the settings. A copy from before the first change then lies beside its settings file (`settings.json.before-shellaris`).
+- **Why does Claude sometimes ask in its own dialog?** That happens while your phone or the desktop app is connected, or when you do not answer for a minute and a half, so that the question reaches you there too.
+
+</details>
+
+## Update or switch off
+
+In a shell:
+
+```
+claude plugin update shellaris
+claude plugin disable shellaris
+claude plugin enable shellaris
+```
+
+---
+
+<sub>The pictures show a demo project. Shellaris is an independent project, not made by Anthropic. [MIT license](LICENSE).</sub>

@@ -1,55 +1,127 @@
-# Shellaris für Claude Code
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
+    <img src="docs/logo-light.svg" alt="Shellaris" width="600">
+  </picture>
+</p>
 
-[English](README.md)
+<p align="center">
+  Macht aus Claude Code in deinem Terminal eine App.<br>
+  Knöpfe zum Anklicken, Agents zum Zuschauen, Antworten, die man gern liest.
+</p>
 
-Macht das Claude CLI zur App. Der Mod ändert nur, wie Claude Code im Terminal aussieht und sich bedienen lässt. Claude selbst, deine Chats und deine Dateien bleiben, wie sie sind.
+<p align="center"><a href="README.md">English</a> &nbsp;·&nbsp; <b>Deutsch</b></p>
+
+![Claude Code mit Shellaris: Eine Frage wird getippt, fünf Agents starten und leuchten oben rechts in einer kleinen Galaxie auf, dann entsteht die Antwort als Karte mit Tabelle, Balken und Checkliste](docs/shellaris.webp)
 
 ## Installieren
 
-Im Eingabefeld von Claude Code im Terminal:
+Tippe das in Claude Code im Terminal ein:
 
 ```
 /plugin install shellaris --marketplace aprooritech/shellaris
 ```
 
-Mit `y` bestätigen und Enter drücken. Danach einmal `/tui fullscreen` eingeben, dann gehen anklickbare Knöpfe und die Seitenleiste. Die Sprache stellst du in den Einstellungen (F6) um.
+1. Bestätige mit `y` und drück dann Enter.
+2. Gib einmal `/tui fullscreen` ein. Damit gehen die Knöpfe und die Seitenleiste an.
 
-Nötig ist ein aktuelles Claude Code (gebaut mit 2.1.355 bis 2.1.358). Gebaut und getestet ist der Mod unter Windows 11 mit Windows Terminal. Auf Mac und Linux sollte er auch laufen, ohne geteilte Chats und Bilder, ausprobiert hat das aber noch niemand.
+Shellaris startet auf Englisch. Mit F6 öffnest du die Einstellungen, dort stellst du ganz oben auf Deutsch um.
 
-## Was es gibt
+Der Mod ändert nur, wie Claude Code aussieht und sich bedienen lässt. Claude selbst, deine Chats und deine Dateien bleiben, wie sie sind.
 
-- **Knopfleiste** über dem Eingabefeld: neuer Chat, Chat rechts daneben, darunter oder im Tab, Dateien, Netz, Chats, Konnektoren, Einstellungen. Darunter Modell (auch ältere), Denkaufwand (auch Ultracode), Kontext, Usage (wie viel von deinem Limit verbraucht ist), Git und Ordner, ganz rechts in einem gemeinsamen Knopf das Mikrofon (Spracheingabe an oder aus) und das Telefon (Claude anrufen, noch einmal legt auf); ist etwas an, fließt daneben eine Welle. Ein Klick öffnet ein Menü zum Wechseln.
-- **Dateien**: wo du gerade bist, was dieser Chat angelegt oder geändert hat, und die Datei, die Claude in diesem Moment schreibt, leuchtet. Ein Klick zeigt die Änderungen.
-- **Netz**: alle Agents als leuchtende Punkte in einem lebenden Netz, mit Signalen zwischen ihnen. Darunter steht, wer was tut, wer auf wen wartet und welche Aufgabe von welcher abhängt. Klappst du die Seitenleiste mit » ein, schwebt ein kleines Netz oben rechts weiter mit (ab 134 Spalten Breite). Auch dort siehst du jeden laufenden Agent und was er tut; deine Nachrichten rücken daneben, damit nichts davor liegt.
-- **Chats**: welche Chats gerade offen sind und was sie tun, und frühere zum Weitermachen, hier oder daneben.
-- **Konnektoren**: womit Claude verbunden ist (claude.ai, Plugins, eigene Server), was davon eine Anmeldung braucht oder nicht antwortet, und welche Werkzeuge jeder mitbringt. „Verwalten“ öffnet Claudes eigene Liste zum Anmelden, Aus- und Einschalten.
-- **Antworten als Karten**, schon während Claude schreibt: deine Nachrichten als Blase, getippte Befehle als kleiner runder Knopf, Claudes Text als Karte, dazu Tabellen, Checklisten, Hinweiskarten, Code mit Kopierknopf, Balken, Kurven, Spalten, Ablaufdiagramme und Bilder.
-- **Fragen als Karten**, wenn Claude etwas von dir wissen will.
-- **Einstellungen**: sechs Sprachen (Englisch, Deutsch, Spanisch, Französisch, Portugiesisch, Chinesisch), 15 Farbthemen, neun bewegte Hintergründe, Aussehen der Nachrichten (gefüllte Karten, leichte Rahmen oder Claudes Original), Art des Netzes, Hintergrund, Durchsichtigkeit und Bild des Terminalfensters, und was überhaupt zu sehen ist.
+## Sieh deinen Agents bei der Arbeit zu
+
+Teilt Claude die Arbeit auf, wird jeder Agent zu einem leuchtenden Punkt, und zwischen den Punkten laufen Signale. Du siehst, wer was tut, wie lange schon und wer auf wen wartet. Als Form gibt es Kugel, Galaxie oder Gehirn.
+
+![Das Netz in der großen Ansicht: sechs Agents rund um Claude in der Mitte, mit Namen, was jeder gerade tut und wie lange schon](docs/network.webp)
+
+Klappst du die Seitenleiste ein, bleibt ein kleines Netz oben rechts in deinem Chat.
+
+## Antworten, die man gern liest
+
+Tabellen, Balken, Kurven, Ablaufdiagramme, Checklisten, Hinweise und Code mit Kopierknopf, schon während Claude noch schreibt.
+
+![Zwei Antworten als Karten: eine mit Tabelle, Balken, Checkliste und Tipp, die andere mit Ablaufdiagramm und Code](docs/replies.webp)
+
+Braucht Claude eine Entscheidung von dir, bekommst du Karten zum Auswählen:
+
+![Claude fragt, wo der dunkle Modus anfangen soll, und zeigt drei Karten zur Auswahl](docs/question.webp)
+
+## Eine Leiste für alles
+
+Über dem Eingabefeld öffnest du neue Chats und siehst Modell, Denkaufwand, Kontext, Usage, Git und Ordner. Ein Klick zeigt mehr oder lässt dich wechseln. Ganz rechts sind Mikrofon und Telefon, um mit Claude zu sprechen.
+
+![Die Knopfleiste, ihre Menüs öffnen sich nacheinander: Modell, Denkaufwand, Usage und Git](docs/bar.webp)
+
+## Neben dem Chat
+
+Außer dem Netz hat die Seitenleiste vier weitere Bereiche:
+
+- **Dateien**: was dieser Chat angelegt oder geändert hat. Die Datei, die Claude gerade schreibt, leuchtet, und ein Klick zeigt die Änderungen.
+- **Chats**: welche Chats offen sind und was sie tun, dazu frühere zum Weitermachen.
+- **Konnektoren**: womit Claude verbunden ist, welche Werkzeuge das bringt und wo du dich noch anmelden musst.
+- **Einstellungen**: Sprache, Farben, Hintergründe und was überhaupt zu sehen ist.
+
+<p align="center">
+  <img src="docs/files.webp" width="49%" alt="Der Bereich Dateien: Eine Datei, die gerade geschrieben wird, leuchtet, darunter steht, was dieser Chat geändert hat, und das Projekt">
+  <img src="docs/chats.webp" width="49%" alt="Der Bereich Chats: drei offene Chats und ein früherer">
+  <img src="docs/connectors.webp" width="49%" alt="Der Bereich Konnektoren: drei verbundene Server mit ihren Werkzeugen, einer nicht erreichbar">
+  <img src="docs/settings.webp" width="49%" alt="Der Bereich Einstellungen: Sprache und Farbthema">
+</p>
+
+## Mehrere Chats auf einmal
+
+Öffne einen neuen Chat rechts, darunter oder im Tab, und wechsle mit Alt und den Pfeiltasten hin und her. Dafür brauchst du Windows Terminal.
+
+![Zwei Chats nebeneinander in einem Fenster](docs/chats-side-by-side.webp)
+
+## 15 Farbthemen
+
+![Die 15 Farbthemen, jedes als Stern: Claude, Ozean, Wald, Violett, Rose, Neon, Mono, Sonne, Nacht, Kirsche, Minze, Nord, Vampir, Kaffee und Lava](docs/themes.webp)
+
+Dazu kommen neun bewegte Hintergründe, drei Arten von Nachrichten und sechs Sprachen: Englisch, Deutsch, Spanisch, Französisch, Portugiesisch und Chinesisch. Alles steht in den Einstellungen, drück F6.
 
 ## Tasten
 
 | Taste | Was passiert |
 | --- | --- |
-| F2 | Knopfleiste: Pfeiltasten bewegen, Enter drückt, Esc verlässt sie |
-| F3, F4, F5, F6, F7 | Dateien, Netz, Chats, Einstellungen, Konnektoren: Pfeiltasten bewegen (wenn das Eingabefeld leer ist), Enter öffnet, dieselbe Taste schließt wieder |
-| 1 bis 5 | in der Seitenleiste zwischen den Bereichen wechseln. In der großen Ansicht des Netzes gehen dafür Pfeiltasten und Enter, zurück geht es mit Esc oder „Klein“ |
-| Alt + Pfeiltasten | zwischen Chats in geteilten Fenstern wechseln |
-| Alt + Umschalt + Pfeiltasten | ein geteiltes Fenster größer oder kleiner ziehen |
+| <kbd>F2</kbd> | Knopfleiste: Pfeiltasten bewegen, Enter drückt, Esc verlässt sie |
+| <kbd>F3</kbd> <kbd>F4</kbd> <kbd>F5</kbd> <kbd>F6</kbd> <kbd>F7</kbd> | Dateien, Netz, Chats, Einstellungen, Konnektoren. Dieselbe Taste schließt wieder |
+| <kbd>1</kbd> bis <kbd>5</kbd> | In der Seitenleiste den Bereich wechseln |
+| <kbd>Alt</kbd> + Pfeiltasten | Zwischen Chats in geteilten Fenstern wechseln |
+| <kbd>Alt</kbd> + <kbd>Umschalt</kbd> + Pfeiltasten | Ein geteiltes Fenster größer oder kleiner ziehen |
 
-Ohne F-Tasten: `/shellaris`, `/shellaris dateien`, `/shellaris netz`, `/shellaris chats`, `/shellaris konnektoren`, `/shellaris einstellungen`.
+Keine F-Tasten? Gib `/shellaris dateien` ein, oder `netz`, `chats`, `konnektoren`, `einstellungen`.
 
 ## Gut zu wissen
 
-- Klicken und die Seitenleiste neben dem Chat brauchen die Vollbild-Darstellung: `/tui fullscreen`. Zurück: `/tui classic`.
-- Geteilte Chats brauchen Windows Terminal, Bilder im Terminal brauchen Windows.
-- Modell und Denkaufwand gelten wie bei `/model` und `/effort` auch für neue Chats, Ultracode nur für den laufenden.
-- Steht nach einem Druck auf Rechts, Unten oder Tab ein Befehl im Eingabefeld, darf der Mod in diesem Ordner selbst keine Programme starten (das ist so in Hintergrund-Chats, deren Ordner du noch nicht freigegeben hast). Tipp ein `!` davor und drück Enter, dann öffnet sich der Chat.
-- Damit sich auch Claudes eigene Teile (Rahmen, Seitenleiste, Ladezeile) mitfärben: Einstellungen, „Claudes eigene Farben“, „Wie das Farbthema“ drücken und in der Liste einmal „Shellaris“ wählen. Zurück geht es an derselben Stelle.
-- Chats, die im Hintergrund weiterlaufen, stehen unter „Gerade offen“. Antippen, dann Rechts, Unten oder Tab.
-- Durchsichtigkeit und Hintergrundbild ändern die Einstellungsdatei von Windows Terminal. Daneben liegt sie so, wie sie vor der ersten Änderung war (`settings.json.before-shellaris`).
-- Ist dein Handy oder die Desktop-App mit dem Chat verbunden, oder antwortest du anderthalb Minuten nicht, fragt Claude wieder über seinen eigenen Dialog. So kommt die Frage auch dort an.
+- Du brauchst ein aktuelles Claude Code. Shellaris ist mit 2.1.355 bis 2.1.358 entstanden.
+- Gebaut und getestet ist der Mod unter Windows 11 mit Windows Terminal. Auf Mac und Linux sollte er auch laufen, ohne geteilte Chats und Bilder, ausprobiert hat das aber noch niemand.
 
-## Ausschalten
+<details>
+<summary><b>Weitere Fragen und Antworten</b></summary>
 
-`claude plugin disable shellaris` schaltet den Mod ab, `claude plugin enable shellaris` wieder an, `claude plugin update shellaris` holt eine neuere Fassung.
+- **Die Knöpfe reagieren nicht, oder die Seitenleiste fehlt?** Beides braucht die Vollbild-Darstellung: `/tui fullscreen`. Zurück: `/tui classic`.
+- **Wo ist das kleine Netz?** Es braucht ein Fenster mit mindestens 134 Spalten und eine geschlossene Seitenleiste.
+- **Gelten Modell und Denkaufwand auch für neue Chats?** Ja, wie bei `/model` und `/effort`. Ultracode gilt nur für den laufenden Chat.
+- **Nach einem Druck auf Rechts, Unten oder Tab steht ein Befehl im Eingabefeld?** Dann darf Shellaris in diesem Ordner selbst keine Programme starten, zum Beispiel in Hintergrund-Chats, deren Ordner du noch nicht freigegeben hast. Tipp ein `!` davor und drück Enter, dann öffnet sich der Chat.
+- **Wie färben sich auch Claudes eigene Teile mit,** zum Beispiel Rahmen und Ladezeile? In den Einstellungen unter „Claudes eigene Farben“ auf „Wie das Farbthema“ drücken und in der Liste einmal „Shellaris“ wählen. Zurück geht es an derselben Stelle.
+- **Was ist mit Chats, die im Hintergrund weiterlaufen?** Sie stehen unter „Gerade offen“. Antippen, dann Rechts, Unten oder Tab.
+- **Ändert Shellaris mein Windows Terminal?** Nur wenn du in den Einstellungen Durchsichtigkeit oder Hintergrundbild änderst. Neben der Einstellungsdatei liegt dann eine Kopie von vor der ersten Änderung (`settings.json.before-shellaris`).
+- **Warum fragt Claude manchmal in seinem eigenen Dialog?** Das passiert, wenn dein Handy oder die Desktop-App verbunden ist oder du anderthalb Minuten nicht antwortest. So kommt die Frage auch dort an.
+
+</details>
+
+## Aktualisieren oder ausschalten
+
+In einer Shell:
+
+```
+claude plugin update shellaris
+claude plugin disable shellaris
+claude plugin enable shellaris
+```
+
+---
+
+<sub>Die Bilder zeigen ein Beispielprojekt und die englische Oberfläche. Shellaris ist ein unabhängiges Projekt und nicht von Anthropic. [MIT-Lizenz](LICENSE).</sub>
